@@ -1,0 +1,24 @@
+name: application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ready_made_ui:
+    path: ../ready_made_ui
+  feature_config_module:
+    path: ../feature_config_module
+  flutter_riverpod:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
